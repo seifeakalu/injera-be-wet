@@ -5,9 +5,9 @@ and race against the clock to collect every possible combination from the open d
 sums to the target value game for android and web fully responsive.
 
 ---
-<a href="https://appetize.io/app/b_5tn6m23o7er6ey5lry3mukna6u">Play Enjera be wet Android App</a>
+<a href="https://appetize.io/app/b_smu3xehpwo4z23trrapqv2vzri">Play Enjera be wet Android App</a>
 </br></br>
-<a href="https://seifeakalu.github.io/enjera-be-wet/">Play enjera be wet web </a>
+<a href="https://seifeakalu.github.io/injera-be-wet/">Play enjera be wet web </a>
 
 ## 🎬 Screenshots
 
